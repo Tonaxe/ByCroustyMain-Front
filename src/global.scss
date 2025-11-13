@@ -1,0 +1,126 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+
+:root {
+    --byc-font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        "Roboto", "Segoe UI", sans-serif;
+
+    --ion-font-family: var(--byc-font-family);
+
+    --ion-background-color: #000000;
+    --ion-background-color-rgb: 0, 0, 0;
+
+    --ion-text-color: #ffffff;
+    --ion-text-color-rgb: 255, 255, 255;
+
+    --byc-font-size-xs: 0.72rem;
+    --byc-font-size-sm: 0.82rem;
+    --byc-font-size-md: 0.95rem;
+    --byc-font-size-lg: 1.1rem;
+    --byc-font-size-xl: 1.35rem;
+}
+
+body {
+    font-family: var(--byc-font-family);
+    background-color: #000000;
+    color: #ffffff;
+}
+
+ion-content {
+    --background: #000000;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.byc-btn-primary {
+    --background: var(--byc-yellow);
+    --background-activated: var(--byc-yellow-dark);
+    --color: var(--byc-black);
+    --border-radius: var(--byc-radius-pill);
+    --box-shadow: var(--byc-shadow-soft);
+    text-transform: none;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.byc-btn-secondary {
+    --background: transparent;
+    --color: var(--byc-yellow);
+    --border-color: var(--byc-yellow);
+    --border-style: solid;
+    --border-width: 1px;
+    --border-radius: var(--byc-radius-pill);
+    text-transform: none;
+    font-weight: 600;
+}
+
+.byc-card {
+    background: #111111;
+    border-radius: var(--byc-radius-card);
+    box-shadow: var(--byc-shadow-soft);
+    padding: 1rem 1.2rem;
+}
+
+.byc-bottom-bar {
+    background: var(--byc-yellow);
+    color: var(--byc-black);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.6);
+}
+
+.byc-auth {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.byc-auth__logo {
+  margin-top: 14vh;
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.byc-auth__content {
+  margin-top: 2.4rem;
+  padding: 0 2.4rem;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.byc-auth__tagline {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin: 0 0 2.4rem 0;
+}
+
+.byc-auth__buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.byc-auth__buttons ion-button {
+  width: 100%;
+}
