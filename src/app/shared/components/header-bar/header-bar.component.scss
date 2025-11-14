@@ -1,0 +1,76 @@
+.byc-header {
+    height: 70px;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000000;
+    color: var(--byc-yellow);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+}
+
+.byc-header__left {
+    display: flex;
+    align-items: center;
+    min-width: 56px;
+}
+
+.byc-header__logo {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    display: block;
+    filter: invert(76%) sepia(81%) saturate(536%) hue-rotate(359deg) brightness(103%) contrast(104%);
+}
+
+.byc-header__center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.byc-header__title {
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.byc-header__right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 92px;
+    justify-content: flex-end;
+}
+
+.byc-header__points {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.byc-header__coin {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--byc-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.byc-header__coin-img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+    filter: brightness(0) saturate(100%);
+}

@@ -1,0 +1,16 @@
+<header class="byc-header">
+  <div class="byc-header__left">
+    <img src="assets/logoSmall.svg" alt="ByCrousty" class="byc-header__logo" />
+  </div>
+  <div class="byc-header__center">
+    <span class="byc-header__title">{{ title }}</span>
+  </div>
+  <div class="byc-header__right" *ngIf="showPoints && points !== null">
+    <span class="byc-header__points">
+      {{ points }} pts
+    </span>
+    <div class="byc-header__coin">
+      <img src="assets/logoSmall.svg" alt="Puntos" class="byc-header__coin-img" />
+    </div>
+  </div>
+</header>

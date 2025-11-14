@@ -1,0 +1,25 @@
+<nav class="byc-bottom-nav">
+  <button class="nav-item" [class.active]="active === 'home'" (click)="goTo('home')">
+    <ion-icon name="home-outline" class="nav-item__icon"></ion-icon>
+    <span class="nav-item__label">Inicio</span>
+  </button>
+
+  <button class="nav-item" [class.active]="active === 'qr'" (click)="goTo('qr')">
+    <ion-icon name="qr-code-outline" class="nav-item__icon"></ion-icon>
+    <span class="nav-item__label">Mi QR</span>
+  </button>
+
+  <button class="nav-item nav-item--logo" [class.active]="active === 'rewards'" (click)="goTo('rewards')">
+    <img src="assets/logoSmall.ico" alt="ByCrousty" class="nav-item__logo" />
+  </button>
+
+  <button class="nav-item" [class.active]="active === 'promos'" (click)="goTo('promos')">
+    <ion-icon name="pricetag-outline" class="nav-item__icon"></ion-icon>
+    <span class="nav-item__label">Promos</span>
+  </button>
+
+  <button class="nav-item" [class.active]="active === 'profile'" (click)="goTo('profile')">
+    <ion-icon name="person-circle-outline" class="nav-item__icon"></ion-icon>
+    <span class="nav-item__label">Perfil</span>
+  </button>
+</nav>

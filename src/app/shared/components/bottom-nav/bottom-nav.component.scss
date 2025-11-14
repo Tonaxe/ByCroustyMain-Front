@@ -1,0 +1,75 @@
+.byc-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0; 
+    height: 72px;
+    padding: 6px 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: var(--byc-yellow);
+    color: var(--byc-black);
+    z-index: 20;
+}
+
+.nav-item {
+    position: relative;
+    flex: 1;
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 0;
+    font-size: 0.7rem;
+    color: rgba(0, 0, 0, 0.55);
+    transition:
+        color 150ms ease-out,
+        transform 150ms ease-out;
+}
+
+.nav-item__icon {
+    font-size: 1.4rem;
+    color: inherit;
+    transition: transform 150ms ease-out;
+}
+
+.nav-item__label {
+    font-weight: 500;
+}
+
+.nav-item.active {
+    color: #000000;
+    transform: translateY(-2px);
+}
+
+.nav-item.active .nav-item__label {
+    font-weight: 700;
+}
+
+.nav-item.active .nav-item__icon {
+    transform: scale(1.15);
+}
+
+.nav-item--logo {
+    flex: 1.2;
+}
+
+.nav-item__logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    display: block;
+    filter: grayscale(0.4) opacity(0.6);
+    transition:
+        filter 150ms ease-out,
+        transform 150ms ease-out;
+}
+
+.nav-item--logo.active .nav-item__logo {
+    filter: none;
+    transform: scale(1.15);
+}
